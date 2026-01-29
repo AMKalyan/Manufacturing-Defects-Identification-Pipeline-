@@ -170,7 +170,7 @@ manufacturing-defects-identification-pipeline/
 │   └── manufacturingdefectdataset.csv                # Raw dataset (add if license permits)
 │
 ├── reports/
-│   └── 22101-22102-Lean-Manufacturing-Project-Report.pdf  # Detailed academic report
+│   └── Project report.pdf                            # Detailed academic report
 │
 └── assets/
     └── model_performance_comparison.png              # Visualization assets (optional)
